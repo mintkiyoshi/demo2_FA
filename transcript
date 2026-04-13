@@ -1,0 +1,10 @@
+# Compile of full_adder.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 01:45:49 on Apr 14,2026
+# Loading work.testbench
+# Loading work.full_adder
+# End time: 01:47:38 on Apr 14,2026, Elapsed time: 0:01:49
+# Errors: 0, Warnings: 10
