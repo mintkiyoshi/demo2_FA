@@ -2,9 +2,9 @@
 
 module testbench;
 		// tb signals
-		reg  a;
-		reg  b;
-		reg  c;
+		reg  A;
+		reg  B;
+		reg  C;
 		wire ysum;
 		wire ycout;
 		
@@ -13,9 +13,9 @@ module testbench;
 		full_adder dut(
 			.sum(ysum),
 			.cout(ycout),
-			.A(a),
-			.B(b),
-			.cin(c)
+			.A(A),
+			.B(B),
+			.cin(C)
 		);
 		
 		
@@ -23,14 +23,14 @@ module testbench;
 		
 		initial begin
 	
-		a =0; b =0; c =0; #10;
-		a =0; b =0; c =1; #10;
-		a =0; b =1; c =0; #10;
-		a =0; b =1; c =1; #10;
-		a =1; b =0; c =0; #10;
-		a =1; b =0; c =1; #10;
-		a =1; b =1; c =0; #10;
-		a =1; b =1; c =1; #10;
+		A =0; B =0; C =0; #10;
+		A =0; B =0; C =1; #10;
+		A =0; B =1; C =0; #10;
+		A =0; B =1; C =1; #10;
+		A =1; B =0; C =0; #10;
+		A =1; B =0; C =1; #10;
+		A =1; B =1; C =0; #10;
+		A =1; B =1; C =1; #10;
 		end 
 		
 endmodule

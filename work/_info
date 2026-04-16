@@ -10,48 +10,48 @@ z2
 cModel Technology
 dC:/intelFPGA/20.1
 vfull_adder
-Z0 !s110 1776102335
+!s110 1776308025
 !i10b 1
-!s100 V8QeUV[c;_SZRPXHPm2I82
-Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IYCP4kEbfINR0<IKNA7=QW3
-Z2 VDg1SIo80bB@j0V0VzS_@n1
-Z3 dC:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA
-w1776099718
+!s100 nO6Z?``1EG[02EghM9lXW3
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Im]FWHehY]3BJF??ZIN:Gd0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA
+w1776307225
 8C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/full_adder.v
 FC:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/full_adder.v
-!i122 1
-L0 16 24
-Z4 OV;L;2020.1;71
+!i122 7
+L0 16 15
+Z3 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z5 !s108 1776102335.000000
+!s108 1776308025.000000
 !s107 C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/full_adder.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/full_adder.v|
 !i113 1
-Z6 o-work work
-Z7 tCvgOpt 0
+Z4 o-work work
+Z5 tCvgOpt 0
 vtestbench
-R0
+!s110 1776308026
 !i10b 1
-!s100 8=o1JKh^3TSLBTl_T=nP91
+!s100 1AD2KYHA78ki_T3mCoREV2
+R0
+ILD=RI;gRn3nioM2^MUDRa1
 R1
-I^AHT^<g39138de88CGPd30
 R2
-R3
-w1776102310
-8C:\Users\LOQ\Desktop\FPGA_demo\T09\demo2_FA\testbench.v
-FC:\Users\LOQ\Desktop\FPGA_demo\T09\demo2_FA\testbench.v
-!i122 2
+w1776307757
+8C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/testbench.v
+FC:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/testbench.v
+!i122 8
 L0 3 34
-R4
+R3
 r1
 !s85 0
 31
-R5
-!s107 C:\Users\LOQ\Desktop\FPGA_demo\T09\demo2_FA\testbench.v|
-!s90 -reportprogress|300|-work|work|-stats=none|C:\Users\LOQ\Desktop\FPGA_demo\T09\demo2_FA\testbench.v|
+!s108 1776308026.000000
+!s107 C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/LOQ/Desktop/FPGA_demo/T09/demo2_FA/testbench.v|
 !i113 1
-R6
-R7
+R4
+R5

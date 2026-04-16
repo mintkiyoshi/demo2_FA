@@ -1,10 +1,62 @@
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 10:53:40 on Apr 16,2026
+# Loading work.testbench
+# Loading work.full_adder
 # Compile of full_adder.v was successful.
 # Compile of testbench.v was successful.
 # 2 compiles, 0 failed with no errors.
+run
+add wave -position end  sim:/testbench/A
+add wave -position end  sim:/testbench/B
+add wave -position end  sim:/testbench/C
+add wave -position end  sim:/testbench/ysum
+add wave -position end  sim:/testbench/ycout
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run -all
+run -all
+run -all
+run -all
+# Break key hit
 vsim work.testbench
+# End time: 10:55:14 on Apr 16,2026, Elapsed time: 0:01:34
+# Errors: 0, Warnings: 3
 # vsim work.testbench 
-# Start time: 01:45:49 on Apr 14,2026
+# Start time: 10:55:14 on Apr 16,2026
 # Loading work.testbench
 # Loading work.full_adder
-# End time: 01:47:38 on Apr 14,2026, Elapsed time: 0:01:49
-# Errors: 0, Warnings: 10
+add wave -position end  sim:/testbench/A
+add wave -position end  sim:/testbench/B
+add wave -position end  sim:/testbench/C
+add wave -position end  sim:/testbench/ysum
+add wave -position end  sim:/testbench/ycout
+run -all
+# End time: 11:34:15 on Apr 16,2026, Elapsed time: 0:39:01
+# Errors: 0, Warnings: 1
